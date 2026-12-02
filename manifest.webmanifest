@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "История Казахстана — 93 билета",
+  "short_name": "История Казахстана",
+  "description": "Тренажёр по истории Казахстана с интервальным повторением",
+  "lang": "ru",
+  "start_url": "./History_Kazakhstan_Trainer_SRS.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f1",
+  "theme_color": "#175e53",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
